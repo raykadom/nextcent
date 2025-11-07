@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    border:0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+
+}
+:root{
+    --color-neutral-Black:#263238;
+    --color-neutral-D_Grey:#4D4D4D;
+    --color-neutral-Grey: #717171;
+    --color-neutral-L_Grey:#89939E;
+    --color-neutral-L_Grey:#ABBED1;
+    --color-neutral-Silver:#ABBED1;
+    --color-neutral-White:#FFFFFF;
+    --color-primary-PRIMARY:#4CAF4F;
+    --color-secondary-secondary:#263238;
+    --color-info-info:#2194f3;
+    --color-ColorShade:Shade 1,#43A046;
+    --color-ColorShade:Shade 2,#388E3B;
+    --color-ColorShade:Shade 3,#237D31;
+    --color-ColorShade:Shade 4,#1B5E1F;
+    --color-ColorShade:Shade 5,#103E13;
+    --color-ColorTint: Tint 1,#66BB69;
+    --color-ColorTint:Tint 2,#81C784;
+    --color-ColorTint: Tint 3,#A5D6A7;
+    --color-ColorTint:Tint 4,#C8E6C9;
+    --color-ColorTint:Tint 5,#E8F5E9;
+    --color-Action-Warning:#FBC02D;
+    --color-Action-Error:#E53835;
+    --color-Action-Success:#2E7D31;
+     --font-family: "inter";
+     --font-headline-1-size:64px;
+     --font-headline-2-size:36px;
+     --font-headline-3-weight:600;
+     --font-headline-4-size:20px;
+     --font-body2-weight-regular:400;
+     --font-body3-size:14px
+
+
+} 
+
+a{
+    text-decoration:none;
+
+
+}
